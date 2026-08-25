@@ -1,0 +1,4 @@
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/usart.c:5:6:usart1_init	0	static
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/usart.c:26:6:usart1_send_char	0	static
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/usart.c:33:6:usart1_send_string	8	static
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/usart.c:40:5:__io_putchar	16	static

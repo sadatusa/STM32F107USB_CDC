@@ -1,0 +1,7 @@
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/aht15.c:13:13:i2c_delay	0	static
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/aht15.c:80:16:i2c_read_byte	24	static
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/aht15.c:32:13:i2c_start	8	static
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/aht15.c:54:16:i2c_write_byte	32	static
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/aht15.c:43:13:i2c_stop	8	static
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/aht15.c:111:5:aht15_init	8	static
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/aht15.c:140:5:aht15_read	32	static

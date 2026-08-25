@@ -1,0 +1,41 @@
+# Add sources to executable/library
+target_sources(${PROJECT_NAME} PRIVATE
+    "${CMAKE_CURRENT_SOURCE_DIR}/Src/main.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Src/aht15.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Src/usart.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Src/delay.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Src/syscall.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Src/sysmem.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Src/startup_stm32f103c8tx.s"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Src/stm32f1xx_hal_msp.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Src/stm32f1xx_it.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Src/system_stm32f1xx.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pcd_ex.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usb.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Middlewares/ST/STM32_USB_Device_Library/Class/CDC/Src/usbd_cdc.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_core.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ctlreq.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/Middlewares/ST/STM32_USB_Device_Library/Core/Src/usbd_ioreq.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/USB_DEVICE/App/usb_device.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/USB_DEVICE/App/usbd_cdc_if.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/USB_DEVICE/App/usbd_desc.c"
+    "${CMAKE_CURRENT_SOURCE_DIR}/USB_DEVICE/Target/usbd_conf.c"
+)
+
+configure_file("${CMAKE_CURRENT_SOURCE_DIR}/STM32F103C8TX_FLASH.ld" "${CMAKE_CURRENT_BINARY_DIR}" COPYONLY)
+
+set_target_properties(${PROJECT_NAME} PROPERTIES LINK_DEPENDS "${CMAKE_CURRENT_BINARY_DIR}/STM32F103C8TX_FLASH.ld")

@@ -1,0 +1,4 @@
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/build/Release/CMakeFiles/STM32F103USB_CDC.dir
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/build/Release/CMakeFiles/flash.dir
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/build/Release/CMakeFiles/edit_cache.dir
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/build/Release/CMakeFiles/rebuild_cache.dir

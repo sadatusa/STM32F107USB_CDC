@@ -1,0 +1,3 @@
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/delay.c:6:6:delay_init	0	static
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/delay.c:14:6:delay_us	0	static,ignoring_inline_asm
+E:/tempbackup/projects/antigravity/STM32GCC/testonly/testonly/Src/delay.c:25:6:delay_ms	0	static
